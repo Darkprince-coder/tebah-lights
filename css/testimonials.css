@@ -1,0 +1,487 @@
+/* ============================================
+   TESTIMONIALS SECTION STYLES - CAROUSEL VERSION
+   ============================================ */
+
+.testimonials-section {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #fffef7 0%, #fff9e6 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background decoration */
+.testimonials-section::before {
+    content: '💡';
+    position: absolute;
+    font-size: 15em;
+    opacity: 0.03;
+    top: -50px;
+    right: -50px;
+    pointer-events: none;
+}
+
+.testimonials-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Section Header */
+.testimonials-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.testimonials-header .section-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    color: #1a1a1a;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.testimonials-header h2 {
+    font-size: 2.5em;
+    color: #2d2d2d;
+    margin-bottom: 15px;
+}
+
+.testimonials-header p {
+    font-size: 1.1em;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Stats Bar */
+.testimonials-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 200, 50, 0.1);
+    border: 1px solid #ff8c00;
+}
+
+.stat-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 0.95em;
+    
+}
+
+/* ============================================
+   CAROUSEL/SLIDER STYLES
+   ============================================ */
+
+.testimonials-carousel-wrapper {
+    position: relative;
+    padding: 0 60px;
+    margin-bottom: 40px;
+    overflow: hidden; 
+}
+
+.testimonials-carousel {
+    overflow: hidden; 
+    position: relative;
+}
+
+.testimonials-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px;
+}
+
+
+/* Navigation Buttons */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    color: #1a1a1a;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+    transition: all 0.3s;
+    z-index: 10;
+}
+
+.carousel-btn:hover {
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(255, 180, 0, 0.6);
+}
+
+.carousel-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    transform: translateY(-50%);
+}
+
+.carousel-btn-prev {
+    left: 0;
+}
+
+.carousel-btn-next {
+    right: 0;
+}
+
+/* Carousel Dots/Indicators */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.indicator-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 215, 0, 0.3);
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.indicator-dot.active {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    transform: scale(1.3);
+}
+
+.indicator-dot:hover {
+    background: rgba(255, 215, 0, 0.6);
+}
+
+/* Individual Testimonial Card */
+.testimonial-card {
+    background: white;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 10px 30px rgba(255, 200, 50, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    border: 1px solid rgba(255, 215, 0, 0.1);
+    flex-shrink: 0;
+    max-height: 100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+/* Responsive card widths */
+.testimonial-card {
+    width: calc((100% - 60px) / 3); /* 3 cards: 100% minus total gaps (30px × 2) divided by 3 */
+    min-width: 300px;
+}
+
+@media (max-width: 1024px) {
+    .testimonial-card {
+        width: calc((100% - 30px) / 2); /* 2 cards: 100% minus gap (30px × 1) divided by 2 */
+        min-width: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        width: 100%; /* 1 card on mobile */
+        min-width: 0;
+    }
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(255, 180, 0, 0.3);
+}
+
+/* Quote Icon */
+.quote-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 3em;
+    color: rgba(255, 215, 0, 0.2);
+}
+
+/* Customer Info */
+.customer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.customer-photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffd700;
+    flex-shrink: 0;
+}
+
+.customer-details h4 {
+    color: #2d2d2d;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.verified-badge {
+    background: #10b981;
+    color: white;
+    font-size: 0.7em;
+    padding: 3px 8px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+}
+
+.customer-location {
+    color: #999;
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Rating Stars */
+.rating {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 15px;
+}
+
+.star {
+    color: #ffd700;
+    font-size: 1.2em;
+}
+
+/* Review Text */
+.review-text {
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-size: 1.05em;
+    flex-grow: 1;
+    width: 90%;
+}
+
+/* Product Image */
+.product-showcase {
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.product-showcase img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.testimonial-card:hover .product-showcase img {
+    transform: scale(1.05);
+}
+
+/* Review Footer */
+.review-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 215, 0, 0.2);
+    margin-top: auto;
+    width: 90%;
+}
+
+.product-bought {
+    font-size: 0.85em;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.product-bought strong {
+    color: #ffa500;
+}
+
+.review-date {
+    font-size: 0.85em;
+    color: #999;
+    white-space: nowrap;
+}
+
+/* CTA Section */
+.testimonials-cta {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 200, 50, 0.2);
+    margin-top: 60px;
+    border: 1px solid #ff8c00;
+}
+
+.testimonials-cta h3 {
+    font-size: 2em;
+    color: #2d2d2d;
+    margin-bottom: 15px;
+}
+
+.testimonials-cta p {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+   
+}
+
+.cta-btn {
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-size: 1.05em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta-btn-primary {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    color: #1a1a1a;
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.cta-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 180, 0, 0.5);
+}
+
+.cta-btn-secondary {
+    background: white;
+    color: #2d2d2d;
+    border: 2px solid #ffd700;
+}
+
+.cta-btn-secondary:hover {
+    background: #fff9e6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .testimonials-section {
+        padding: 60px 10px;
+    }
+
+    .testimonials-header h2 {
+        font-size: 1.8em;
+    }
+
+    .testimonials-stats {
+        gap: 20px;
+    }
+
+    .stat-item {
+        padding: 15px 20px;
+    }
+
+    .stat-value {
+        font-size: 2em;
+    }
+
+    .testimonials-carousel-wrapper {
+        padding: 0 45px; /
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2em;
+    }
+
+    .testimonial-card {
+        padding: 20px;
+        width: 100%;
+    }
+
+    .testimonials-cta h3 {
+        font-size: 1.5em;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .cta-btn {
+        width: 90%;
+        justify-content: center;
+    }
+    .review-footer{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .testimonials-carousel-wrapper {
+        padding: 0 40px;
+    }
+
+    .carousel-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1em;
+    }
+}

@@ -1,0 +1,181 @@
+.modal{
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 20px ;
+  border-radius: 20px;
+  animation: fade 0.3s ease-out;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+
+.modal-content{
+  background-color: #1a1a1a;
+  margin: 20px auto;
+  padding: 0;
+  border: 1px solid #888;
+  width: 90%;
+  height: 90%;
+  max-width: none;
+  overflow:auto;
+  border-radius: 15px;
+  position: relative;
+  animation: slidedown 0.4s ease-in-out;
+}
+
+.modalImage{
+  width: 300px;
+  height: 300px;
+  border-radius: 20px;
+  object-fit: cover;
+  margin-left: 20px;
+}
+
+.close{
+  color: #fff;
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 35px;
+  font-weight: bold;
+  z-index: 1;
+  cursor: pointer;
+  transition: color 0.4s;
+}
+
+.close:hover,
+.close:focus{
+  color: #fff;
+}
+
+.modal-body{
+  display: grid;
+  color: white;
+  grid-template-rows: 1fr 2fr;
+  gap: 30px;
+  padding: 40px;
+}
+
+.modal-details{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.modal-details h2{
+  font-size: 2rem;
+  color: #f4c430;
+  margin: 0;
+}
+
+.modal-details p{
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+#modalFeatures{
+color: #ddd;
+line-height: 1.8;
+}
+
+#modalFeatures h3{
+  color: #f4c430;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+#modalFeatures li{
+  list-style: none;
+}
+
+#modalFeatures li::before{
+content: "✅";
+margin-right: 2px;
+}
+
+
+
+#modal-add-to-cart{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4c430;
+  color: #000;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin:auto auto;
+  width: 70%;
+  transition: all 0.4s ease;
+}
+
+.modal-add-to-cart:hover{
+  background-color: #d4a420;
+  transform: scale(1.05);
+}
+
+#modalDescription{
+  font-size: 1.1rem;
+line-height: 1.2;
+}
+
+#modalPrice {
+color: #d4a420;
+}
+
+/* Coming Soon Badge in Modal */
+.modal-coming-soon-badge {
+    background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 1.1em;
+    box-shadow: 0 4px 15px rgba(255, 165, 0, 0.3);
+}
+
+/* Disabled button state in modal */
+#modal-add-to-cart:disabled {
+    cursor: not-allowed !important;
+    opacity: 0.6 !important;
+}
+
+#modal-add-to-cart:disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+@keyframes fade {
+  from{
+    opacity: 0;;
+  }
+  to{
+    opacity: 1;
+  }
+}
+
+@keyframes slidedown {
+  from{
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

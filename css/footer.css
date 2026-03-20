@@ -1,0 +1,592 @@
+/* ============================================
+   FOOTER STYLES
+   ============================================ */
+
+.footer {
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+    color: white;
+    padding: 60px 20px 20px;
+    
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Footer Grid */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* Footer Column */
+.footer-column h3 {
+    color: #ffd700;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-column p {
+    color: #d1d5db;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Footer Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #d1d5db;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-links a:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+/* Contact Info */
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #d1d5db;
+}
+
+.contact-info-item .icon {
+    color: #ffd700;
+    font-size: 1.2em;
+    margin-top: 2px;
+}
+
+.contact-info-item a {
+    color: #d1d5db;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-info-item a:hover {
+    color: #ffd700;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-link {
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 215, 0, 0.1);
+    border: 2px solid #ffd700;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.3em;
+    transition: all 0.3s;
+}
+
+.instagram{
+     color: rgb(234, 46, 77);
+}
+
+.facebook{
+    color: #1877f2;
+}
+
+.WhatsApp{
+   color: #25D366 ;
+}
+
+.tiktok{
+color: white;
+}
+
+.phone{
+    color: rgb(58, 58, 232);
+}
+
+.email{
+    color: rgb(243, 214, 214);
+    font-size: 1.2em;
+    margin-top: 2px;
+}
+
+
+.social-link:hover {
+    background: #ffd700;
+    color: #1a1a1a;
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+}
+
+/* Newsletter */
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid rgba(255, 215, 0, 0.3);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-size: 1em;
+}
+
+.newsletter-input:focus {
+    outline: none;
+    border-color: #ffd700;
+}
+
+.newsletter-btn {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.newsletter-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 215, 0, 0.2);
+    padding-top: 30px;
+    text-align: center;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffd700;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.footer-logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.copyright {
+    color: #9ca3af;
+    font-size: 0.9em;
+}
+
+.footer-legal-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.footer-legal-links a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.3s;
+}
+
+.footer-legal-links a:hover {
+    color: #ffd700;
+}
+
+
+/* ============================================
+   FLOATING WHATSAPP BUTTON
+   ============================================ */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+    cursor: pointer;
+    z-index: 4;
+    transition: all 0.3s;
+    animation: floatBounce 3s ease-in-out infinite;
+}
+
+.floating-whatsapp:hover {
+    transform: scale(1.15);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.7);
+}
+
+.floating-whatsapp .whatsapp-icon {
+    animation: wiggle 1s ease-in-out infinite;
+}
+
+/* WhatsApp Tooltip */
+.whatsapp-tooltip {
+    position: absolute;
+    right: 75px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    color: #2d2d2d;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 0.4em;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.floating-whatsapp:hover .whatsapp-tooltip {
+    opacity: 1;
+}
+
+.whatsapp-tooltip::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid white;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+}
+
+/* Animations */
+@keyframes floatBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes wiggle {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(-15deg);
+    }
+    75% {
+        transform: rotate(15deg);
+    }
+}
+
+/* ============================================
+   FEEDBACK BUTTON
+   ============================================ */
+
+.floating-feedback {
+    position: fixed;
+    bottom: 110px;
+    right: 30px;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    color: #1a1a1a;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.95em;
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+    cursor: pointer;
+    z-index: 4;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation: slideIn 0.5s ease-out;
+}
+
+.floating-feedback:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 180, 0, 0.6);
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(200px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* ============================================
+   FEEDBACK MODAL
+   ============================================ */
+
+.feedback-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 20px 0;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.feedback-modal.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.feedback-modal-content {
+    background: white;
+    border-radius: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    width: 90%;
+    max-height: none;
+    overflow-y:  visible;
+    position: relative;
+    animation: slideUp 0.4s ease-out;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Modal Header */
+.feedback-modal-header {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    padding: 25px 30px;
+    border-radius: 20px 20px 0 0;
+    position: relative;
+}
+
+.feedback-modal-header h2 {
+    color: #1a1a1a;
+    font-size: 1.5em;
+    margin-bottom: 8px;
+}
+
+.feedback-modal-header p {
+    color: #333;
+    font-size: 0.95em;
+}
+
+.feedback-close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.5em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    color: #1a1a1a;
+}
+
+.feedback-close-btn:hover {
+    background: white;
+    transform: rotate(90deg);
+}
+
+/* Modal Body */
+.feedback-modal-body {
+    padding: 30px;
+    max-height: none; /* ← REMOVE max-height */
+    overflow: visible;
+}
+
+.feedback-form-group {
+    margin-bottom: 20px;
+}
+
+.feedback-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #2d2d2d;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+.feedback-form-group input,
+.feedback-form-group textarea,
+.feedback-form-group select {
+    width: 90%;
+    padding: 12px 15px;
+    border: 2px solid rgba(255, 215, 0, 0.3);
+    border-radius: 10px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.feedback-form-group input:focus,
+.feedback-form-group textarea:focus,
+.feedback-form-group select:focus {
+    outline: none;
+    border-color: #ffd700;
+}
+
+.feedback-form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Rating Stars */
+.rating-stars {
+    display: flex;
+    gap: 10px;
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+.rating-star {
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #d1d5db;
+}
+
+.rating-star:hover,
+.rating-star.active {
+    color: #ffd700;
+    transform: scale(1.2);
+}
+
+/* Submit Button */
+.feedback-submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb800 100%);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.feedback-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 180, 0, 0.5);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-legal-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .floating-whatsapp {
+        bottom: 20px;
+        right: 20px;
+        width: 55px;
+        height: 55px;
+    }
+
+    .floating-feedback {
+        bottom: 95px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 0.85em;
+    }
+
+    .whatsapp-tooltip {
+        display: none;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .payment-methods {
+        justify-content: center;
+    }
+}
+

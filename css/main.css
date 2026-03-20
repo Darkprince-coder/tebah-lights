@@ -1,0 +1,61 @@
+@import url('hero.css');
+@import url('products.css');
+@import url('modal.css');
+@import url('cart.css');
+@import url('testimonials.css');
+@import url('about.css');
+@import url('footer.css');
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(135deg, #ffe259 0%, #ffa751 100%);
+}
+
+/* ===== LOCATION SECTION ===== */
+#location {
+  text-align: center;
+  padding: 30px 20px;
+  color: black;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  margin: 60px auto;
+  width: 90%;
+  max-width: 1000px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+#location h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+#location p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 400px;
+  border: none;
+  filter: brightness(0.95);
+  transition: filter 0.3s ease;
+}
+
+.map-container iframe:hover {
+  filter: brightness(1);
+}
+
